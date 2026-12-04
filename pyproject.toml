@@ -10,7 +10,8 @@ authors = [
   { name="John Balvin", email="johnchristian@hotmail.es" },
 ]
 readme= "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 keywords=['zillow', 'scraper', 'crawler']
 dependencies=['bs4>=4.15.0','requests>=2.34.2','curl_cffi>=0.17.0']
 requires-python = ">=3.10"
