@@ -12,6 +12,18 @@ This project is an open-source tool developed in Python for extracting product i
 ### Important
 - Use rotating residential proxies, zillow will block if you make multiple requests with the same IP, 
 
+### Proxy and captcha troubleshooting
+
+Datacenter IPs are commonly challenged by Zillow's PerimeterX captcha. Use a
+legitimate residential proxy provider and rotate the exit IP for repeated
+requests. Reusing a browser session's cookies can also reduce challenges, but
+captchas are controlled by Zillow and cannot be bypassed reliably.
+
+`pyzill.ZillowBlockedError` is raised when a response is a captcha or HTTP
+403/429 challenge, making the failure explicit instead of returning empty
+property data. Never commit proxy credentials or session cookies to source
+control.
+
 ### Install
 
 ```bash

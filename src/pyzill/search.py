@@ -186,7 +186,7 @@ def search(
         "Cache-Control": "no-cache",
         "Pragma": "no-cache",
         "origin": "https://www.zillow.com",
-        "Sec-Ch-Ua": '"Not_A Brand";v="8", "Chromium";v="120", "Google Chrome";v="120"',
+        "Sec-Ch-Ua": '"Chromium";v="152", "Google Chrome";v="152", "Not?A_Brand";v="99"',
         "Sec-Ch-Ua-Mobile": "?0",
         "Sec-Ch-Ua-Platform": '"Windows"',
         "Sec-Fetch-Dest": "document",
@@ -194,7 +194,7 @@ def search(
         "Sec-Fetch-Site": "none",
         "Sec-Fetch-User": "?1",
         "Upgrade-Insecure-Requests": "1",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
     }
     inputData = {
         "searchQueryState": {
@@ -252,7 +252,7 @@ def search(
         json=inputData,
         headers=headers,
         proxies=proxies,  
-        impersonate="chrome124",
+        impersonate="chrome",
     )
     data = response.json()
     return data.get("cat1", {}).get("searchResults", {})
