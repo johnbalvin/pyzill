@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyzill"
-version = '1.0.4'
+version = '1.0.5'
 description = 'Zillow scraper in Python'
 authors = [
   { name="John Balvin", email="johnchristian@hotmail.es" },
@@ -13,7 +13,7 @@ readme= "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 keywords=['zillow', 'scraper', 'crawler']
-dependencies=['bs4>=4.15.0','requests>=2.34.2','curl_cffi>=0.17.0']
+dependencies=['beautifulsoup4>=4.15.0','requests>=2.34.2','curl_cffi>=0.17.0']
 requires-python = ">=3.10"
 
 [project.urls]
